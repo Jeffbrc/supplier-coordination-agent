@@ -1,0 +1,4 @@
+anthropic>=0.25.0
+pdfplumber>=0.10.0
+notion-client>=2.2.1
+python-dotenv>=1.0.0

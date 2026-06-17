@@ -1,0 +1,46 @@
+Adaptyv Bio SA — Lab Expansion Requirements
+EPFL Innovation Park, Building B, Lausanne
+June 2026
+
+We are expanding our protein engineering lab to accommodate 4 additional researchers
+and scale up our nanofluidic screening capabilities. Below is the equipment and
+consumables list for Q3 procurement.
+
+HIGH PRIORITY (needed before new team members start in August):
+
+- 2x Eppendorf Research Plus pipette sets (0.1-10µL, 10-100µL, 100-1000µL) with
+  autoclavable tips. We prefer Eppendorf or equivalent quality.
+
+- 1x benchtop centrifuge, refrigerated, capacity minimum 24 x 1.5mL tubes,
+  max speed 15,000 rpm. Eppendorf 5425R or equivalent.
+
+- 500 boxes of 1.5mL Eppendorf Safe-Lock tubes (autoclaved, DNA/RNA-free).
+
+- 1x -80°C ultra-low temperature freezer, 300-500L capacity, for sample storage.
+  Thermo Scientific or Eppendorf preferred.
+
+- PCR consumables: 1000x 96-well PCR plates (low-profile, skirted, clear) and
+  5 rolls of optical adhesive film.
+
+MEDIUM PRIORITY (first month of operation):
+
+- 1x AKTA Pure 25 FPLC system (or equivalent) for protein purification,
+  with a starter column kit (HisTrap, StrCat, Superdex 200). GE Healthcare / Cytiva.
+
+- Lab management software subscription — ELN (Electronic Lab Notebook),
+  preferably Benchling or equivalent, 10 seats, annual license.
+
+- 10x 1-litre PETG media bottles with caps (autoclavable), VWR or Nalgene brand.
+
+LOW PRIORITY (nice to have in Q3):
+
+- 1x label printer for sample tubes and storage boxes, Brady or Dymo compatible
+  with 1.5mL tube labels.
+
+- 200x cryogenic storage boxes (81-position, cardboard, for -80°C storage).
+
+Notes:
+- All pricing should be in CHF or EUR
+- Preferred payment: Net 30
+- Delivery address: EPFL Innovation Park, Bâtiment B, 1015 Lausanne, Switzerland
+- All equipment must comply with Swiss electrical standards (230V/50Hz)
